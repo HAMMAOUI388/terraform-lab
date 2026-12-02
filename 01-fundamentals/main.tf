@@ -4,5 +4,5 @@ terraform {
 
 resource "local_file" "devops_lab" {
   filename = "${path.module}/hello.txt"
-  content  = "Hello! My first Terraform project."
+  content  = var.message
 }
